@@ -1,0 +1,278 @@
+// Лабораторна робота №8 — SCSS на основі Lab7 (header#events_container + новини lpnu.ua)
+// Компіляція: sass --watch scss:css
+
+// ---------- Кольори ----------
+$primary-color:   #252775;
+$secondary-color: #00a1e4;
+$text-color:      #333;
+$muted-color:     #757575;
+$light-bg:        #f6f6f6;
+$white:           #fff;
+
+// ---------- Шрифти ----------
+$font-family:     "Roboto Condensed", Arial, sans-serif;
+$font-size-base:  1.5rem;
+$font-size-small: 1.3rem;
+$font-size-date:  1.4rem;
+$font-size-event: 1.6rem;
+$font-size-news:  1.8rem;
+$font-size-title: 2.8rem;
+$font-size-title-sm: 2.2rem;
+
+// ---------- Відступи ----------
+$gap-x: 2rem;
+$gap-y: 3rem;
+
+// ---------- Брейкпоінти ----------
+$breakpoints: (
+    mobile: 576px,
+    tablet: 768px,
+    desktop: 1024px
+);
+
+@mixin respond-to($breakpoint) {
+    @if map-has-key($breakpoints, $breakpoint) {
+        @media (min-width: map-get($breakpoints, $breakpoint)) {
+            @content;
+        }
+    }
+}
+
+// ширина flex-елемента, коли в ряду $n елементів
+@function flex-col($n, $gap: $gap-x) {
+    @return calc((100% - #{$n - 1} * #{$gap}) / #{$n});
+}
+
+// ---------- Анімації ----------
+@keyframes slide-in {
+    from { opacity: 0; transform: translateX(-24px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pop-in {
+    0%   { opacity: 0; transform: scale(0.92); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+// ---------- База ----------
+html { font-size: 10px; }
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: $font-family;
+    font-size: $font-size-base;
+    line-height: 1.4;
+    color: $text-color;
+    background: $white;
+}
+
+a { text-decoration: none; }
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 100%;
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+// ================= HEADER: події =================
+#events_container {
+    padding: 2rem 0;
+    background: $primary-color;
+
+    @include respond-to(tablet) {
+        padding: 3rem 0;
+    }
+
+    .events-title {
+        margin: 1.5rem 0 3rem;
+        font-size: $font-size-title-sm;
+        font-weight: 400;
+        text-align: center;
+
+        @include respond-to(tablet) {
+            font-size: $font-size-title;
+        }
+
+        a {
+            color: $white;
+            border-bottom: 2px solid $white;
+            transition: color 0.6s ease, border-color 0.6s ease;
+
+            &:hover {
+                color: $secondary-color;
+                border-color: $secondary-color;
+            }
+        }
+    }
+
+    .events {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: stretch;
+        gap: $gap-y $gap-x;
+    }
+
+    .event {
+        display: flex;
+        flex: 0 1 100%;                               // mobile: 1 подія
+        animation: slide-in 0.7s ease-out both;
+
+        @include respond-to(tablet)  { flex-basis: flex-col(3); }   // 3 події
+        @include respond-to(desktop) { flex-basis: flex-col(6); }   // 6 подій
+
+        @for $i from 2 through 6 {
+            &:nth-child(#{$i}) {
+                animation-delay: ($i - 1) * 0.1s;
+            }
+        }
+
+        > a {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            color: $text-color;
+            background: $white;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+            &:hover {
+                transform: translateY(-6px);
+                box-shadow: 0 10px 24px rgba(#000, 0.35);
+
+                img { opacity: 1; }
+                .event__title { color: $primary-color; }
+            }
+        }
+
+        img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            opacity: 0.85;
+            transition: opacity 0.6s ease;
+        }
+
+        &__date {
+            margin: 0;
+            padding: 1.2rem;
+            font-size: $font-size-date;
+            text-align: center;
+            border-bottom: 1px dotted $primary-color;
+        }
+
+        &__title {
+            flex-grow: 1;
+            margin: 0;
+            padding: 1.2rem;
+            font-size: $font-size-event;
+            font-weight: 400;
+            line-height: 1.2;
+            background: $light-bg;
+            transition: color 0.3s ease;
+        }
+    }
+}
+
+// ================= MAIN: новини =================
+.main-container {
+    padding: 2rem 15px 4rem;
+}
+
+.news {
+    &__heading {
+        margin: 2rem 0 3rem;
+        font-size: $font-size-title-sm;
+        font-weight: 400;
+        text-align: center;
+
+        @include respond-to(tablet) {
+            font-size: $font-size-title;
+        }
+
+        a {
+            color: $primary-color;
+            transition: color 0.4s ease;
+
+            &:hover { color: $secondary-color; }
+        }
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: 1fr;                                   // mobile: 1 колонка
+        gap: $gap-y $gap-x;
+
+        @include respond-to(tablet)  { grid-template-columns: repeat(2, minmax(0, 1fr)); }  // 2 колонки
+        @include respond-to(desktop) { grid-template-columns: repeat(4, minmax(0, 1fr)); }  // 4 колонки
+    }
+}
+
+.news-item {
+    animation: pop-in 0.6s ease-out both;
+
+    > a {
+        display: block;
+        color: $primary-color;
+
+        &:hover {
+            .news-item__teaser img { transform: scale(1.07); }
+            .news-item__date { background: $secondary-color; }
+            .news-item__title { color: $secondary-color; }
+        }
+    }
+
+    &__teaser {
+        position: relative;
+        margin: 0;
+        overflow: hidden;
+        border-bottom: 2px solid $muted-color;
+
+        img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+    }
+
+    &__date {
+        position: absolute;
+        left: 1.5rem;
+        bottom: 0;
+        padding: 0.5rem 0.7rem;
+        font-size: $font-size-small;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: $white;
+        background: $muted-color;
+        transition: background-color 0.4s ease;
+    }
+
+    &__title {
+        margin: 1.2rem 0 0;
+        font-size: $font-size-news;
+        font-weight: 700;
+        line-height: 1.25;
+        transition: color 0.4s ease;
+    }
+}
+
+.page-footer {
+    padding: 1.5rem;
+    text-align: center;
+    color: #666;
+    border-top: 1px solid #eee;
+
+    a { color: $primary-color; }
+}

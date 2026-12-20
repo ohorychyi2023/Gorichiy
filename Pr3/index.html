@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="World Trivia — компанія, що створює вікторини про природу, історію та культуру світу.">
+    <title>World Trivia — вікторини про світ</title>
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/logo.svg" alt="" width="44" height="44">
+            <span>World Trivia</span>
+        </div>
+        <nav aria-label="Навігація по сайту">
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>World Trivia — перевір, як добре ти знаєш планету</h1>
+            <p>Ми створюємо короткі вікторини про чудеса природи, стародавні цивілізації та культури різних країн. Щотижня — нові запитання, таблиця лідерів і щоденна головоломка для найдопитливіших.</p>
+        </section>
+
+        <section id="trivia" aria-labelledby="trivia-title">
+            <h2 id="trivia-title">Цікаві факти тижня</h2>
+            <div class="fact">
+                <img src="img/pyramids.svg" alt="Піраміди Гізи в пустелі" width="150" height="100">
+                <p><strong>Піраміда Хеопса</strong> майже 3800 років була найвищою спорудою, створеною людиною, — до побудови Лінкольнського собору в Англії.</p>
+            </div>
+            <div class="fact">
+                <img src="img/aurora.svg" alt="Зелене полярне сяйво над горами" width="150" height="100">
+                <p><strong>Полярне сяйво</strong> виникає, коли частинки сонячного вітру стикаються з атомами кисню та азоту на висоті 100–300 км.</p>
+            </div>
+            <div class="fact">
+                <img src="img/reef.svg" alt="Кораловий риф із рибками" width="150" height="100">
+                <p><strong>Великий Бар'єрний риф</strong> — найбільша жива структура на Землі, його видно навіть з орбіти.</p>
+            </div>
+            <div class="fact">
+                <img src="img/volcano.svg" alt="Вулкан, що димить" width="150" height="100">
+                <p><strong>Мауна-Лоа</strong> на Гаваях — найбільший активний вулкан: від основи на дні океану його висота перевищує 9 км.</p>
+            </div>
+        </section>
+
+        <section id="categories" aria-labelledby="cat-title">
+            <h2 id="cat-title">Категорії вікторин</h2>
+            <ul class="cat-list">
+                <li><a href="#trivia">Чудеса природи</a></li>
+                <li><a href="#trivia">Стародавній світ</a></li>
+                <li><a href="#trivia">Столиці країн</a></li>
+                <li><a href="#trivia">Винаходи</a></li>
+                <li><a href="#trivia">Космос</a></li>
+                <li><a href="#trivia">Кухні світу</a></li>
+            </ul>
+        </section>
+
+        <section id="scores" aria-labelledby="scores-title">
+            <h2 id="scores-title">Таблиця результатів</h2>
+            <div class="table-scroll">
+                <table>
+                    <caption class="visually-hidden">Десять найкращих результатів гравців за грудень 2026 року</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Rank</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Score</th>
+                            <th scope="col">Country</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Анна Савчук</td><td>1240</td><td>Україна</td><td>Космос</td><td><time datetime="2026-12-16">16.12.2026</time></td></tr>
+                        <tr><td>2</td><td>Tomás Novák</td><td>1185</td><td>Чехія</td><td>Стародавній світ</td><td><time datetime="2026-12-15">15.12.2026</time></td></tr>
+                        <tr><td>3</td><td>Ingrid Olsen</td><td>1150</td><td>Норвегія</td><td>Чудеса природи</td><td><time datetime="2026-12-15">15.12.2026</time></td></tr>
+                        <tr><td>4</td><td>Дмитро Гнатюк</td><td>1120</td><td>Україна</td><td>Столиці країн</td><td><time datetime="2026-12-14">14.12.2026</time></td></tr>
+                        <tr><td>5</td><td>Lucía Romero</td><td>1095</td><td>Аргентина</td><td>Кухні світу</td><td><time datetime="2026-12-13">13.12.2026</time></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="subscribe" aria-labelledby="sub-title">
+            <h2 id="sub-title">Головоломка дня</h2>
+            <p>Одне складне запитання щоранку — просто на вашу пошту.</p>
+            <button type="button" class="btn-pulse">Підписатися на Puzzle of the Day<span class="visually-hidden"> — щоденну головоломку на email</span></button>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Зв'язатися з нами</h2>
+            <p>Знайшли помилку у вікторині чи маєте ідею нової категорії? Напишіть нам.</p>
+            <form class="form" action="#" method="post">
+                <label for="f-name">Ім'я</label>
+                <input type="text" id="f-name" name="name" autocomplete="name" required>
+                <label for="f-email">Email</label>
+                <input type="email" id="f-email" name="email" autocomplete="email" required>
+                <label for="f-msg">Повідомлення</label>
+                <textarea id="f-msg" name="message" rows="5" required></textarea>
+                <button type="submit">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 World Trivia · Горичий Олександр, ТК-41 · <a href="../index.html">До списку робіт</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+<circle cx="150" cy="150" r="146" fill="#0d47a1"/><circle cx="150" cy="150" r="128" fill="#fff"/>
+<circle cx="150" cy="150" r="118" fill="none" stroke="#0d47a1" stroke-width="3" stroke-dasharray="6 6"/>
+<path d="M150 70v120M150 120l-35-30M150 120l35-30M150 150l-45-25M150 150l45-25" stroke="#43a047" stroke-width="7" stroke-linecap="round"/>
+<circle cx="115" cy="90" r="8" fill="#1e88e5"/><circle cx="185" cy="90" r="8" fill="#1e88e5"/><circle cx="105" cy="125" r="8" fill="#1e88e5"/><circle cx="195" cy="125" r="8" fill="#1e88e5"/><circle cx="150" cy="65" r="9" fill="#1e88e5"/>
+<text x="150" y="225" font-family="Arial" font-size="22" font-weight="700" fill="#0d47a1" text-anchor="middle">IT COLLEGE</text>
+<text x="150" y="250" font-family="Arial" font-size="14" fill="#0d47a1" text-anchor="middle">LVIV POLYTECHNIC</text></svg>

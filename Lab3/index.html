@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab3 — YouTube-канал IT коледжу Львівської політехніки</title>
+    <style>
+        body { margin: 0; font-family: "Segoe UI", Tahoma, sans-serif; color: #212121; background: #f5f7fb; }
+        h1 { margin: 0; padding: 20px 30px; background: #0d47a1; color: #fff; font-size: 28px; }
+        .page { display: grid; grid-template-columns: 1fr 300px; gap: 30px; padding: 25px 30px; }
+        main section { margin-bottom: 30px; padding: 20px; background: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+        h2 { margin-top: 0; color: #0d47a1; }
+        .subscribe { display: inline-block; padding: 10px 26px; background: #c62828; color: #fff; font-weight: 600; text-decoration: none; border-radius: 22px; }
+        .subscribe:hover { background: #8e0000; }
+        video { display: block; width: 80%; height: 540px; background: #000; }
+        iframe { display: block; width: 100%; height: 420px; border: 0; }
+        aside ul { margin: 0; padding: 0; list-style: none; }
+        aside li { margin-bottom: 14px; }
+        aside a { display: block; color: #212121; text-decoration: none; }
+        aside img { display: block; width: 100%; border-radius: 8px; }
+        aside span { display: block; margin-top: 4px; font-weight: 600; }
+        footer { padding: 14px; text-align: center; color: #fff; background: #0d47a1; }
+        footer a { color: #bbdefb; }
+        @media (max-width: 900px) { .page { grid-template-columns: 1fr; } video { width: 100%; height: auto; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>IT коледж Львівської політехніки</h1>
+    </header>
+
+    <div class="page">
+        <main>
+            <article>
+                <section id="logo">
+                    <img src="img/logo.svg" alt="Логотип IT коледжу Львівської політехніки" height="300">
+                </section>
+
+                <section id="about">
+                    <h2>Про канал</h2>
+                    <p>Офіційний YouTube-канал Фахового коледжу інформаційних технологій Національного університету «Львівська політехніка»: відео про спеціальності, студентське життя, вступну кампанію та події коледжу.</p>
+                    <p><a class="subscribe" href="https://www.youtube.com/@itcollegelviv?sub_confirmation=1" target="_blank" rel="noopener">Підписатися</a></p>
+                </section>
+
+                <section id="video">
+                    <h2>Відео про коледж</h2>
+                    <video controls preload="metadata">
+                        <source src="media/promo.mp4" type="video/mp4">
+                        <p>Ваш браузер не підтримує відео. <a href="media/promo.mp4">Завантажити відео</a>.</p>
+                    </video>
+                </section>
+
+                <section id="audio">
+                    <h2>Аудіо</h2>
+                    <audio controls preload="metadata">
+                        <source src="media/jingle.wav" type="audio/wav">
+                        <p>Ваш браузер не підтримує аудіо. <a href="media/jingle.wav">Завантажити аудіо</a>.</p>
+                    </audio>
+                </section>
+
+                <section id="stream">
+                    <h2>Трансляція про навчання в коледжі</h2>
+                    <iframe src="https://www.youtube.com/embed?listType=user_uploads&amp;list=itcollegelviv"
+                            title="Відео YouTube-каналу IT коледжу"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allowfullscreen></iframe>
+                </section>
+
+                <section id="map">
+                    <h2>Карта: Університети та коледжі Львова</h2>
+                    <iframe src="https://www.google.com/maps?q=%D1%83%D0%BD%D1%96%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82+%D0%9B%D1%8C%D0%B2%D1%96%D0%B2&amp;output=embed"
+                            title="Карта університетів і коледжів Львова" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                </section>
+            </article>
+        </main>
+
+        <aside>
+            <h2>Спеціальності та освітні програми</h2>
+            <ul>
+                <li><a href="https://www.youtube.com/@itcollegelviv/videos" target="_blank" rel="noopener"><img src="img/preview1.svg" alt="Прев'ю відео «Програмна інженерія»"><span>121 Інженерія програмного забезпечення</span></a></li>
+                <li><a href="https://www.youtube.com/@itcollegelviv/videos" target="_blank" rel="noopener"><img src="img/preview2.svg" alt="Прев'ю відео «Комп'ютерні науки»"><span>122 Комп'ютерні науки. Вступ у IT</span></a></li>
+                <li><a href="https://www.youtube.com/@itcollegelviv/videos" target="_blank" rel="noopener"><img src="img/preview3.svg" alt="Прев'ю відео «Телекомунікації»"><span>172 Телекомунікації та радіотехніка</span></a></li>
+                <li><a href="https://www.youtube.com/@itcollegelviv/videos" target="_blank" rel="noopener"><img src="img/preview4.svg" alt="Прев'ю відео «Мережі»"><span>172 Інжиніринг комп'ютерних мереж</span></a></li>
+                <li><a href="https://www.youtube.com/@itcollegelviv/videos" target="_blank" rel="noopener"><img src="img/preview5.svg" alt="Прев'ю відео «Інформаційна справа»"><span>029 Інформаційна, бібліотечна та архівна справа</span></a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Горичий Олександр, ТК-41 · <a href="../index.html">До списку робіт</a></p>
+    </footer>
+</body>
+</html>

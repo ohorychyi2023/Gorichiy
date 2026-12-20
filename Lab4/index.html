@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student card FORM — Горичий Олександр</title>
+</head>
+<body>
+    <header>
+        <h1>Student card FORM</h1>
+    </header>
+
+    <main>
+        <form action="#" method="post" enctype="multipart/form-data">
+            <section>
+                <h2>Personal Information</h2>
+                <fieldset>
+                    <legend>Provide your details</legend>
+                    <p>
+                        <label for="full-name">Full Name:</label>
+                        <input type="text" id="full-name" name="full_name" placeholder="Enter your full name" required minlength="3" maxlength="60">
+                    </p>
+                    <p>
+                        <label for="user-email">Email:</label>
+                        <input type="email" id="user-email" name="email" placeholder="Enter your email" required>
+                    </p>
+                    <p>
+                        <label for="user-password">Password:</label>
+                        <input type="password" id="user-password" name="password" placeholder="Enter a password" required minlength="8">
+                    </p>
+                    <p>
+                        <label for="user-age">Age:</label>
+                        <input type="number" id="user-age" name="age" min="15" max="99" step="1">
+                    </p>
+                    <p>
+                        <label for="birth-date">Date of Birth:</label>
+                        <input type="date" id="birth-date" name="birth_date" min="1950-01-01" max="2011-12-31">
+                    </p>
+                    <p>
+                        Gender:<br>
+                        <input type="radio" id="g-male" name="gender" value="male" checked>
+                        <label for="g-male">Male</label><br>
+                        <input type="radio" id="g-female" name="gender" value="female">
+                        <label for="g-female">Female</label><br>
+                        <input type="radio" id="g-other" name="gender" value="other">
+                        <label for="g-other">Other</label>
+                    </p>
+                    <p>
+                        Languages Known:<br>
+                        <input type="checkbox" id="l-en" name="languages" value="english">
+                        <label for="l-en">English</label><br>
+                        <input type="checkbox" id="l-es" name="languages" value="spanish">
+                        <label for="l-es">Spanish</label><br>
+                        <input type="checkbox" id="l-fr" name="languages" value="french">
+                        <label for="l-fr">French</label>
+                    </p>
+                    <p>
+                        <label for="country">Country:</label>
+                        <select id="country" name="country" required>
+                            <option value="" disabled selected>Select your country</option>
+                            <option value="UA">Ukraine</option>
+                            <option value="PL">Poland</option>
+                            <option value="CZ">Czech Republic</option>
+                            <option value="SK">Slovakia</option>
+                            <option value="LT">Lithuania</option>
+                        </select>
+                    </p>
+                </fieldset>
+            </section>
+
+            <section>
+                <h2>College Subjects</h2>
+                <fieldset>
+                    <legend>Select your subjects</legend>
+                    <p>
+                        <label for="subjects">Choose subjects:</label><br>
+                        <select id="subjects" name="subjects" multiple size="4">
+                            <option value="math">Mathematics</option>
+                            <option value="cs">Computer Science</option>
+                            <option value="physics">Physics</option>
+                            <option value="chemistry">Chemistry</option>
+                            <option value="english">English</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="cs-interest">Rate your interest in Computer Science:</label>
+                        <input type="range" id="cs-interest" name="cs_interest" min="1" max="10" value="8">
+                    </p>
+                </fieldset>
+            </section>
+
+            <section>
+                <h2>Skills Assessment</h2>
+                <fieldset>
+                    <legend>Assess your skills</legend>
+                    <p>
+                        <label for="skills">Describe your skills:</label><br>
+                        <textarea id="skills" name="skills" rows="5" cols="50" placeholder="List your skills here..." maxlength="1000"></textarea>
+                    </p>
+                    <p>
+                        <label for="resume">Upload your resume:</label>
+                        <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx">
+                    </p>
+                    <p>
+                        <label for="fav-color">Pick your favorite color:</label>
+                        <input type="color" id="fav-color" name="favorite_color" value="#1e88e5">
+                    </p>
+                    <p>
+                        <label for="study-time">Preferred study time:</label>
+                        <input type="time" id="study-time" name="study_time" min="07:00" max="22:00">
+                    </p>
+                    <p>
+                        <input type="submit" value="Submit Survey">
+                    </p>
+                </fieldset>
+            </section>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; Student card by Горичий Олександр. All rights reserved.</p>
+    </footer>
+</body>
+</html>

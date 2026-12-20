@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична робота №4 — Робота з об'єктами в JavaScript. Прототипне наслідування</title>
+    <style>
+        body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: #1f2933; background: #f5f7fa; }
+        header { padding: 18px 30px; background: #f7df1e; color: #1f2933; }
+        header h1 { margin: 0; font-size: 24px; }
+        header p { margin: 6px 0 0; }
+        main { max-width: 960px; margin: 0 auto; padding: 20px; }
+        section { margin-bottom: 20px; padding: 16px 20px; background: #fff; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+        h2 { margin-top: 0; font-size: 20px; }
+        .hint { color: #52606d; }
+        button { margin: 4px 8px 4px 0; padding: 8px 16px; font: inherit; color: #fff; background: #3e4c59; border: 0; border-radius: 6px; cursor: pointer; }
+        button:hover { background: #1f2933; }
+        #output { min-height: 60px; padding: 12px; font: 14px/1.5 Consolas, "Courier New", monospace; white-space: pre; overflow-x: auto; color: #e4e7eb; background: #1f2933; border-radius: 6px; }
+        .line--error { color: #ff9b9b; }
+        .line--warn { color: #ffd479; }
+        footer { padding: 14px; text-align: center; color: #52606d; }
+        footer a { color: #1f2933; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Практична робота №4. Робота з об'єктами в JavaScript. Прототипне наслідування</h1>
+        <p>Горичий Олександр, ТК-41</p>
+    </header>
+    <main>
+        <section>
+            <h2>Завдання</h2>
+            <p class="hint">Варіант 1 — «Система управління курсами». Тестові об'єкти створюються при завантаженні сторінки.</p>
+            <ol>
+                <li>Course — назва курсу, список студентів, додавання студентів.</li>
+                <li>Teacher — ім'я викладача, список курсів, додавання курсів.</li>
+                <li>Student — ім'я студента, список курсів, перегляд курсів.</li>
+                <li>Спільні методи через прототипне наслідування (Person.prototype).</li>
+            </ol>
+
+        </section>
+        <section>
+            <h2>Результат виконання (дублює вкладку Console)</h2>
+            <div id="output" role="log" aria-live="polite"></div>
+        </section>
+    </main>
+    <footer>
+        <p><a href="../index.html">← До списку робіт</a></p>
+    </footer>
+    <script src="js/console-mirror.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,224 @@
+/* Практична робота №2 — макет «Home» (варіант 1), Figma «Landing Page UI Kit».
+   Кольори й текстові стилі — з панелі Properties, відступи виміряно з Alt. */
+
+/* 1. Змінні */
+:root {
+    --c-text: #2D2D2D;
+    --c-blue: #3366FF;
+    --c-yellow: #F8D57E;
+    --c-white: #FFFFFF;
+    --bg-hero: #F7F5FD;
+    --bg-video: #F2FAF8;
+    --bg-card: #F7F7F7;
+    --bg-review: #E5F4F2;
+    --bg-cta: #FCFAF5;
+    --radius: 10px;
+    --wrap: 1080px;
+}
+
+/* 2. Скидання */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    line-height: 32px;
+    color: var(--c-text);
+    background: var(--c-white);
+}
+
+img { display: block; max-width: 100%; height: auto; }
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+
+.wrap {
+    width: 100%;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 3. Кнопки */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(45, 45, 45, .18); }
+.btn--yellow { padding: 16px 50px; background: var(--c-yellow); }
+.btn--blue { padding: 11px 32px; background: var(--c-blue); color: var(--c-white); }
+
+/* 4. Логотип */
+.brand { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 600; }
+
+/* 5. Top bar (Auto layout: horizontal, space-between, center) */
+.topbar__row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+}
+
+.menu { display: flex; gap: 40px; }
+.menu a { transition: color .2s; }
+.menu a:hover { color: var(--c-blue); }
+
+/* 6. Hero: фото + текст */
+.hero { padding: 80px 0; background: var(--bg-hero); }
+
+.hero__row {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.hero__photo {
+    flex: 0 0 460px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(45, 45, 45, .12);
+}
+
+.hero__text { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.hero__eyebrow { font-size: 16px; font-weight: 500; color: var(--c-blue); text-transform: uppercase; letter-spacing: 2px; }
+.hero__title { font-size: 80px; line-height: 90px; font-weight: 600; }
+.hero__lead { max-width: 466px; opacity: .5; }
+
+/* 7. Video */
+.video { display: flex; justify-content: center; padding: 70px 20px; background: var(--bg-video); }
+
+.video__box {
+    position: relative;
+    width: 765px;
+    max-width: 100%;
+    aspect-ratio: 765 / 460;
+    overflow: hidden;
+    border-radius: var(--radius);
+}
+
+.video__box > img { width: 100%; height: 100%; object-fit: cover; }
+
+.video__box::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(45, 45, 45, .45);
+}
+
+.video__play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 1;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    transition: transform .25s ease;
+}
+
+.video__play:hover { transform: translate(-50%, -50%) scale(1.1); }
+
+/* 8. Partners */
+.partners { padding: 70px 20px; }
+
+.partners__list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px 70px;
+}
+
+.partners__list li { font-size: 28px; font-weight: 600; color: #9E9E9E; transition: color .3s; }
+.partners__list li:hover { color: var(--c-text); }
+
+/* 9. Services: картки 2 × 2 */
+.services { padding: 40px 20px 100px; }
+.section-title { margin-bottom: 60px; font-size: 50px; line-height: 60px; font-weight: 600; text-align: center; }
+
+.services__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 320px);
+    justify-content: center;
+    gap: 40px;
+}
+
+.service {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 40px;
+    background: var(--bg-card);
+    border-radius: var(--radius);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.service img { margin-bottom: 15px; }
+.service h3 { font-size: 18px; font-weight: 600; }
+.service p { opacity: .5; }
+.service:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(45, 45, 45, .08); }
+
+/* 10. Review */
+.review { display: flex; justify-content: center; padding: 120px 20px; background: var(--bg-review); }
+.review__card { display: flex; flex-direction: column; align-items: center; gap: 20px; max-width: 662px; text-align: center; }
+.review blockquote { font-weight: 600; }
+.review__author { display: flex; align-items: center; gap: 14px; margin-top: 20px; text-align: left; line-height: 24px; }
+.review__author img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; }
+
+/* 11. CTA */
+.cta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    padding: 100px 20px;
+    background: var(--bg-cta);
+}
+
+.cta__img { border-radius: var(--radius); }
+.cta__text { display: flex; flex-direction: column; align-items: flex-start; gap: 30px; max-width: 460px; }
+.cta__title { font-size: 50px; line-height: 60px; font-weight: 600; }
+.cta__text p { opacity: .5; }
+
+/* 12. Footer */
+.footer__row { display: flex; justify-content: space-between; align-items: center; min-height: 135px; }
+.footer__links { display: flex; gap: 30px; font-weight: 500; }
+.footer__links a:hover { color: var(--c-blue); }
+.footer__social { display: flex; gap: 16px; }
+.footer__social a { display: block; transition: opacity .2s; }
+.footer__social a:hover { opacity: .6; }
+.footer__back { padding-bottom: 20px; font-size: 14px; text-align: center; opacity: .6; }
+
+/* 13. Мобільна версія (фрейм Home 360px) */
+@media (max-width: 900px) {
+    .topbar__row { height: 80px; }
+    .menu { display: none; }
+    .btn--blue { padding: 6px 20px; font-size: 16px; }
+    .hero { padding: 50px 0; }
+    .hero__row { flex-direction: column; gap: 40px; text-align: center; }
+    .hero__photo { flex-basis: auto; width: 100%; max-width: 320px; }
+    .hero__text { align-items: center; }
+    .hero__title { font-size: 50px; line-height: 60px; }
+    .video { padding: 50px 20px; }
+    .partners { padding: 40px 20px; }
+    .partners__list { gap: 16px 30px; }
+    .partners__list li { font-size: 20px; }
+    .section-title { margin-bottom: 40px; font-size: 36px; line-height: 44px; }
+    .services { padding: 40px 20px 70px; }
+    .services__grid { grid-template-columns: minmax(0, 320px); }
+    .review { padding: 70px 30px; }
+    .cta { flex-direction: column; gap: 40px; padding: 70px 20px; text-align: center; }
+    .cta__text { align-items: center; }
+    .cta__title { font-size: 40px; line-height: 50px; }
+    .footer__row { flex-direction: column; align-items: flex-start; gap: 30px; padding: 40px 20px; }
+    .footer__links { flex-direction: column-reverse; gap: 16px; }
+}

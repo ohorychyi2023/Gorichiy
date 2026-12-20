@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти — Global Adventures Blog</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Контакти</h1>
+        <p>Хочете порадити місто для наступної поїздки чи поставити питання? Напишіть нам!</p>
+    </header>
+    <nav aria-label="Головне меню">
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="kyiv.html">Київ</a></li>
+            <li><a href="barcelona.html">Барселона</a></li>
+            <li><a href="newyork.html">Нью-Йорк</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="contact.html">Контакти</a></li>
+            <li><a href="index.html#subscribe">Підписка</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section aria-labelledby="contact-title">
+            <h2 id="contact-title">Форма зворотного зв'язку</h2>
+            <form action="#" method="post">
+                <label for="c-name">Ім'я</label>
+                <input type="text" id="c-name" name="name" required>
+                <label for="c-email">Email</label>
+                <input type="email" id="c-email" name="email" required>
+                <label for="c-subject">Тема повідомлення</label>
+                <input type="text" id="c-subject" name="subject">
+                <label for="c-message">Повідомлення</label>
+                <textarea id="c-message" name="message" rows="6" required></textarea>
+                <button type="submit">Надіслати</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <nav aria-label="Корисні посилання">
+                <ul>
+                    <li><a href="#">Про нас</a></li>
+                    <li><a href="#">Політика конфіденційності</a></li>
+                    <li><a href="#">Умови використання</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="social-media">
+            <a href="#"><img src="img/faceblock.svg" alt="Faceblock" width="24" height="24"></a>
+            <a href="#"><img src="img/tweety.svg" alt="Tweety" width="24" height="24"></a>
+            <a href="#"><img src="img/instadrama.svg" alt="Instadrama" width="24" height="24"></a>
+        </div>
+        <div>
+            <p>Пишіть нам: <a href="mailto:oleksandr.travel@example.com">oleksandr.travel@example.com</a> або через <a href="contact.html">форму контактів</a></p>
+            <p>&copy; 2035 Oleksandr Adventures Blog.</p>
+        </div>
+    </footer>
+</body>
+</html>

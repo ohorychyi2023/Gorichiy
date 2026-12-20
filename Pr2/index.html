@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pawsome — everything your pet needs. Практична робота №2, верстка макету Home (Figma Landing Page UI Kit).">
+    <title>Pawsome — Home</title>
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="wrap topbar__row">
+            <a class="brand" href="#hero" aria-label="Pawsome — to the top">
+                <img src="assets/logo.svg" alt="" width="36" height="36">
+                <span>Pawsome</span>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul class="menu">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                </ul>
+            </nav>
+            <a class="btn btn--blue" href="#contact">Book a visit</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="wrap hero__row">
+                <img class="hero__photo" src="assets/hero-bulldog@2x.jpg" alt="French bulldog lying on a yellow background" width="460" height="460">
+                <div class="hero__text">
+                    <p class="hero__eyebrow">Pet care in your city</p>
+                    <h1 class="hero__title">Happy pets, happy home</h1>
+                    <p class="hero__lead">Healthy food, daily walks and caring vets — we take care of your pet while you take care of everything else.</p>
+                    <a class="btn btn--yellow" href="#services">Get Started</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="video" id="about" aria-label="About us video">
+            <div class="video__box">
+                <img src="assets/video-cover@2x.png" alt="Husky taking a treat from its owner's hand" width="765" height="460">
+                <button class="video__play" type="button" aria-label="Play the video about Pawsome">
+                    <img src="assets/play.svg" alt="" width="90" height="90">
+                </button>
+            </div>
+        </section>
+
+        <section class="partners" aria-label="Our partners">
+            <ul class="partners__list">
+                <li>Royal&nbsp;Canin</li>
+                <li>Purina</li>
+                <li>Petco</li>
+                <li>Chewy</li>
+                <li>Kong</li>
+                <li>Whiskas</li>
+            </ul>
+        </section>
+
+        <section class="services" id="services" aria-labelledby="services-title">
+            <h2 class="section-title" id="services-title">What we do</h2>
+            <div class="services__grid">
+                <article class="service">
+                    <img src="assets/icon-food.svg" alt="" width="70" height="70">
+                    <h3>Balanced nutrition</h3>
+                    <p>Fresh meals cooked for your pet's age, breed and activity level.</p>
+                </article>
+                <article class="service">
+                    <img src="assets/icon-walk.svg" alt="" width="70" height="70">
+                    <h3>Daily walks</h3>
+                    <p>One-hour walks with an experienced dog walker every day.</p>
+                </article>
+                <article class="service">
+                    <img src="assets/icon-vet.svg" alt="" width="70" height="70">
+                    <h3>Vet consultations</h3>
+                    <p>Online and home visits of certified veterinarians.</p>
+                </article>
+                <article class="service">
+                    <img src="assets/icon-hotel.svg" alt="" width="70" height="70">
+                    <h3>Pet hotel</h3>
+                    <p>A cosy place to stay while you are on vacation.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="review" id="reviews" aria-label="Customer review">
+            <figure class="review__card">
+                <img class="review__quote" src="assets/quote.svg" alt="" width="62" height="46">
+                <blockquote>
+                    <p>Pawsome walkers know our Max better than some of our friends. He comes home tired, clean and happy every single day.</p>
+                </blockquote>
+                <figcaption class="review__author">
+                    <img src="assets/customer@2x.jpg" alt="" width="56" height="56">
+                    <span><strong>Max's owner</strong><br>Lviv</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <section class="cta" id="contact">
+            <img class="cta__img" src="assets/cta-dog@2x.jpg" alt="Illustration of a dog playing with a bone" width="320" height="214">
+            <div class="cta__text">
+                <h2 class="cta__title">Let’s talk, woof!</h2>
+                <p>Ask any question about your pet — we answer within an hour.</p>
+                <a class="btn btn--yellow" href="mailto:hello@pawsome.example">Contact us</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer__row">
+            <a class="brand" href="#hero" aria-label="Pawsome — to the top">
+                <img src="assets/logo.svg" alt="" width="36" height="36">
+                <span>Pawsome</span>
+            </a>
+            <ul class="footer__links">
+                <li>&copy; Pawsome 2026</li>
+                <li><a href="#">Privacy policy</a></li>
+                <li><a href="#">Terms of use</a></li>
+            </ul>
+            <ul class="footer__social" aria-label="Social networks">
+                <li><a href="#" aria-label="Facebook"><img src="assets/facebook.svg" alt="" width="30" height="30"></a></li>
+                <li><a href="#" aria-label="Instagram"><img src="assets/instagram.svg" alt="" width="30" height="30"></a></li>
+                <li><a href="#" aria-label="YouTube"><img src="assets/youtube.svg" alt="" width="30" height="30"></a></li>
+                <li><a href="#" aria-label="Twitter"><img src="assets/twitter.svg" alt="" width="30" height="30"></a></li>
+            </ul>
+        </div>
+        <p class="footer__back"><a href="../index.html">← До списку робіт</a></p>
+    </footer>
+</body>
+</html>

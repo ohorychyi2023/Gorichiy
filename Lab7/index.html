@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab7 — Flexbox, Grid, transitions та animations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header id="events_container" aria-label="Upcoming Events">
+        <div class="container">
+            <h2 class="events-title"><a href="https://lpnu.ua/events">Незабаром у Львівській політехніці</a></h2>
+            <div class="events">
+                    <article class="event">
+                        <a href="https://lpnu.ua/events/den-dyplomatychnoi-sluzhby-ukrainy-razom-z-kafedroiu-mi">
+                            <img src="https://lpnu.ua/sites/default/files/styles/event_teaser/public/2026/12/15/events/39022/1den-diplomatichnoi-sluzhbi-foto-1.jpg?itok=o36thy8W" alt="заставка до матеріалу" width="360" height="200">
+                            <p class="event__date"><time>вт., 22 груд., 13:00</time> – <time>вт., 22 груд., 14:30</time></p>
+                            <h3 class="event__title">День дипломатичної служби України разом з кафедрою МІ</h3>
+                        </a>
+                    </article>
+                    <article class="event">
+                        <a href="https://lpnu.ua/events/zasidannia-vchenoi-rady-natsionalnoho-universytetu-lvivska-politekhnika">
+                            <img src="https://lpnu.ua/sites/default/files/styles/event_teaser/public/2026/12/16/events/39038/znimok-ekrana-2026-12-16-102450.jpg?itok=9eYc-0z3" alt="заставка до матеріалу" width="360" height="200">
+                            <p class="event__date"><time>вт., 22 груд., 15:00</time> – <time>вт., 22 груд., 17:00</time></p>
+                            <h3 class="event__title">Засідання Вченої ради Національного університету «Львівська політехніка»</h3>
+                        </a>
+                    </article>
+                    <article class="event">
+                        <a href="https://lpnu.ua/events/zaproshuiemo-studentiv-shkoliariv-ta-uchniv-koledzhiv-pryiniaty-uchast-v-nulp-open-2027">
+                            <img src="https://lpnu.ua/sites/default/files/styles/event_teaser/public/2026/12/1/events/38766/51geminigeneratedimagen0gqagn0gqagn0gq.jpg?itok=67RUoCOv" alt="заставка до матеріалу" width="360" height="200">
+                            <p class="event__date"><time>пт., 15 січ., 09:00</time> – <time>нд., 21 берез., 15:00</time></p>
+                            <h3 class="event__title">Запрошуємо студентів, школярів та учнів коледжів прийняти участь в Nulp Open 2027</h3>
+                        </a>
+                    </article>
+                    <article class="event">
+                        <a href="https://lpnu.ua/events/bachyty-rozumom-nezriachi-matematyky-v-istorii-nauky-ta-suchasni-zasoby-dostupnosti">
+                            <img src="https://lpnu.ua/sites/default/files/styles/event_teaser/public/2026/12/17/events/39092/mike11le-mele-phd.jpg?itok=GkFUAWkz" alt="заставка до матеріалу" width="360" height="200">
+                            <p class="event__date"><time>ср., 20 січ., 11:40</time> – <time>пт., 22 січ., 13:00</time></p>
+                            <h3 class="event__title">Бачити розумом: незрячі математики в історії науки та сучасні засоби доступності</h3>
+                        </a>
+                    </article>
+                    <article class="event">
+                        <a href="https://lpnu.ua/events/global-game-jam-2027-povertaietsia-i-my-zaproshuiemo-tebe">
+                            <img src="https://lpnu.ua/sites/default/files/styles/event_teaser/public/2026/12/18/events/39118/geminigeneratedimagea4040ff8df012b06.jpeg?itok=9Fr7j8Nv" alt="заставка до матеріалу" width="360" height="200">
+                            <p class="event__date"><time>пн., 25 січ., 08:00</time> – <time>нд., 31 січ., 15:00</time></p>
+                            <h3 class="event__title">Global Game Jam 2027 повертається, і ми запрошуємо тебе</h3>
+                        </a>
+                    </article>
+                    <article class="event">
+                        <a href="https://lpnu.ua/events/mizhnarodnyi-kruhlyi-stil-filosofska-osvita-stan-i-perspektyvy">
+                            <img src="https://lpnu.ua/sites/default/files/styles/event_teaser/public/2026/12/14/events/39011/1geminigeneratedimagefvd4t1fvd4t1fvd4.jpg?itok=awYjSYHa" alt="заставка до матеріалу" width="360" height="200">
+                            <p class="event__date"><time>чт., 11 лют., 11:00</time> – <time>чт., 11 лют., 15:00</time></p>
+                            <h3 class="event__title">Міжнародний круглий стіл «Філософська освіта: стан і перспективи»</h3>
+                        </a>
+                    </article>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container container">
+        <main>
+            <section class="news" aria-labelledby="news-heading">
+                <h2 class="news__heading" id="news-heading"><a href="https://lpnu.ua/news">Новини університету</a></h2>
+                <div class="news__grid">
+                    <article class="news-item">
+                        <a href="https://lpnu.ua/news/shcho-spilnoho-mizh-proiektuvanniam-mostu-medychnoiu-diahnostykoiu-i-rozroblenniam-shi">
+                            <figure class="news-item__teaser">
+                                <img src="https://lpnu.ua/sites/default/files/styles/teaser/public/2026/12/18/news/39128/img9675.jpeg?itok=SH2tB9h7" alt="Ілюстрація до новини" width="720" height="405" loading="lazy">
+                                <figcaption class="news-item__date">18 груд. 2026, 15:45</figcaption>
+                            </figure>
+                            <h3 class="news-item__title">Що спільного між проєктуванням мосту, медичною діагностикою і розробленням ШІ</h3>
+                        </a>
+                    </article>
+                    <article class="news-item">
+                        <a href="https://lpnu.ua/news/lvivska-politekhnika-nalahodzhuie-spivpratsiu-z-ukrainskymy-shkolamy-za-kordonom">
+                            <figure class="news-item__teaser">
+                                <img src="https://lpnu.ua/sites/default/files/styles/teaser/public/2026/12/18/news/39127/im66g8739.jpg?itok=l9H_B3vf" alt="Ілюстрація до новини" width="720" height="405" loading="lazy">
+                                <figcaption class="news-item__date">18 груд. 2026, 15:02</figcaption>
+                            </figure>
+                            <h3 class="news-item__title">Львівська політехніка налагоджує співпрацю з українськими школами за кордоном</h3>
+                        </a>
+                    </article>
+                    <article class="news-item">
+                        <a href="https://lpnu.ua/news/studenty-kafedry-itvs-sered-peremozhtsiv-mizhnarodnoho-konkursu-credico-2026">
+                            <figure class="news-item__teaser">
+                                <img src="https://lpnu.ua/sites/default/files/styles/teaser/public/2026/12/18/news/39126/1studenti-itvs-sered-peremozhciv-credico-2026.jpg?itok=lOdwKw4P" alt="Ілюстрація до новини" width="720" height="405" loading="lazy">
+                                <figcaption class="news-item__date">18 груд. 2026, 14:24</figcaption>
+                            </figure>
+                            <h3 class="news-item__title">Студенти кафедри ІТВС — серед переможців Міжнародного конкурсу «CreDiCo» — 2026</h3>
+                        </a>
+                    </article>
+                    <article class="news-item">
+                        <a href="https://lpnu.ua/news/vykladach-lvivskoi-politekhniky-andrii-hnativ-vziav-uchast-u-mizhnarodnii-konferentsii-ssha">
+                            <figure class="news-item__teaser">
+                                <img src="https://lpnu.ua/sites/default/files/styles/teaser/public/2026/12/18/news/39123/jean-luc-marion.jpg?itok=H-CcNpCL" alt="Ілюстрація до новини" width="720" height="405" loading="lazy">
+                                <figcaption class="news-item__date">18 груд. 2026, 13:10</figcaption>
+                            </figure>
+                            <h3 class="news-item__title">Викладач Львівської політехніки Андрій Гнатів взяв участь у міжнародній конференції (США)</h3>
+                        </a>
+                    </article>
+                    <article class="news-item">
+                        <a href="https://lpnu.ua/events/global-game-jam-2027-povertaietsia-i-my-zaproshuiemo-tebe">
+                            <figure class="news-item__teaser">
+                                <img src="https://lpnu.ua/sites/default/files/styles/teaser/public/2026/12/18/events/39118/geminigeneratedimagea4040ff8df012b06.jpeg?itok=1Unouq9h" alt="Ілюстрація до новини" width="720" height="405" loading="lazy">
+                                <figcaption class="news-item__date">18 груд. 2026, 12:17</figcaption>
+                            </figure>
+                            <h3 class="news-item__title">Global Game Jam 2027 повертається, і ми запрошуємо тебе</h3>
+                        </a>
+                    </article>
+                    <article class="news-item">
+                        <a href="https://lpnu.ua/news/u-lvivskii-politekhnitsi-planuiut-stvoryty-tsentr-reabilitatsii-vidnovlennia-ta-reintehratsii">
+                            <figure class="news-item__teaser">
+                                <img src="https://lpnu.ua/sites/default/files/styles/teaser/public/2026/12/18/news/39113/1img1033.jpg?itok=QDD-X2tr" alt="Ілюстрація до новини" width="720" height="405" loading="lazy">
+                                <figcaption class="news-item__date">18 груд. 2026, 11:00</figcaption>
+                            </figure>
+                            <h3 class="news-item__title">У Львівській політехніці планують створити Центр реабілітації, відновлення та реінтеграції</h3>
+                        </a>
+                    </article>
+                    <article class="news-item">
+                        <a href="https://lpnu.ua/news/dotsenta-lvivskoi-politekhniky-oleksandra-berezka-obraly-do-pravlinnia-hlobalnoi-federatsii">
+                            <figure class="news-item__teaser">
+                                <img src="https://lpnu.ua/sites/default/files/styles/teaser/public/2026/12/18/news/39111/nboard2026landscape-1.jpg?itok=L_8FN6b6" alt="Ілюстрація до новини" width="720" height="405" loading="lazy">
+                                <figcaption class="news-item__date">18 груд. 2026, 10:17</figcaption>
+                            </figure>
+                            <h3 class="news-item__title">Доцента Львівської політехніки Олександра Березка обрали до правління Глобальної федерації мереж відтворюваності</h3>
+                        </a>
+                    </article>
+                    <article class="news-item">
+                        <a href="https://lpnu.ua/news/nataliia-shakhovska-v-yevroparlamenti-predstavyla-bachennia-vidbudovy-ukrainy-cherez-znannia">
+                            <figure class="news-item__teaser">
+                                <img src="https://lpnu.ua/sites/default/files/styles/teaser/public/2026/12/18/news/39109/5244725736885659527y.jpg?itok=5o3d87HJ" alt="Ілюстрація до новини" width="720" height="405" loading="lazy">
+                                <figcaption class="news-item__date">18 груд. 2026, 09:51</figcaption>
+                            </figure>
+                            <h3 class="news-item__title">Наталія Шаховська в Європарламенті представила бачення відбудови України через знання та інновації</h3>
+                        </a>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="page-footer">
+        <p>Горичий Олександр, ТК-41 · <a href="../index.html">До списку робіт</a></p>
+    </footer>
+</body>
+</html>
